@@ -8,6 +8,10 @@ Contador en español para revisar el largo de publicaciones antes de compartirla
 
 La publicación se realiza automáticamente con GitHub Pages cuando hay cambios en `main`.
 
+## Versionado
+
+La versión vigente se muestra en el pie de la aplicación y los cambios se registran en [CHANGELOG.md](CHANGELOG.md). La versión inicial es `v1.0.0`.
+
 ## Uso
 
 Abrí `index.html` en un navegador. El contador muestra caracteres, palabras, tiempo estimado de lectura y el espacio restante según la plataforma elegida.
